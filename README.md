@@ -10,6 +10,10 @@ On a **92-example stream**, Self-StreamICL improved Qwen2.5-0.5B from 9 to 12 co
 - **Results** — `results/` contains real run outputs (`results_qwen_streambench.csv`, `summary_qwen_streambench.csv`).
 - **References** — `references.bib`.
 
+## Verify the results offline
+
+Run `python3 verify_results.py` to check all 552 feedback records against the six summary rows using only the Python standard library.
+
 ## Quick start
 
 ```bash
