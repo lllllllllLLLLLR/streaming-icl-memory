@@ -1,8 +1,8 @@
-# Frugal AI — Continual Learning Benchmark Review & StreamBench Experiments
+# Can language agents learn from their own history?
 
-M2 coursework project (Frugal AI course, Université Paris-Saclay): a **systematic review of continual-learning benchmarks for LLMs and language agents**, plus hands-on StreamBench (Self-StreamICL) experiments.
+On a **92-example stream**, Self-StreamICL improved Qwen2.5-0.5B from 9 to 12 correct answers compared with fixed few-shot prompting. For Qwen2.5-1.5B the count fell from 28 to 26. The [run summary](results/summary_qwen_streambench.csv) shows why the choice of model matters when evaluating memory. This small experiment accompanies a benchmark review at Université Paris-Saclay.
 
-## Highlights
+## What’s inside
 
 - **Systematic benchmark review** (`methodology.md`, `benchmark_anatomy_analysis.md`, `continual_learning_agent_benchmarks.md`) — PRISMA-inspired review of benchmarks (StreamBench, LifelongAgentBench, SWE-Bench-CL, MemoryBench, TRACE, and more), covering RQ1–RQ5: inventory, construction, measurement, validity, comparability.
 - **StreamBench self-streaming ICL experiment** (`StreamBench_Self_StreamICL_M1.ipynb`) — runs StreamBench-style self-stream in-context learning with real results.
@@ -34,4 +34,4 @@ jupyter notebook StreamBench_Self_StreamICL_M1.ipynb
 
 ## Notes
 
-- Model checkpoints and raw experiment data are not included in this repo (see `.gitignore`). 
+- Model checkpoints and raw experiment data are not included in this repo (see `.gitignore`).
