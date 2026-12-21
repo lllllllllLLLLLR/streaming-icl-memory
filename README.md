@@ -1,6 +1,18 @@
-# Can language agents learn from their own history?
+# Can Language Models Learn from Earlier Feedback?
 
 On a **92-example stream**, Self-StreamICL improved Qwen2.5-0.5B from 9 to 12 correct answers compared with fixed few-shot prompting. For Qwen2.5-1.5B the count fell from 28 to 26. The [run summary](results/summary_qwen_streambench.csv) shows why the choice of model matters when evaluating memory. This small experiment accompanies a benchmark review at Université Paris-Saclay.
+
+[Compare the runs](results/summary_qwen_streambench.csv) · [Project index](https://github.com/lllllllllLLLLLR/lllllllllLLLLLR#projects-by-research-area) · October 2026 GitHub archive
+
+![Cumulative accuracy and memory size along the same 92-example stream. The direction of the accuracy change depends on model size.](docs/figures/memory.png)
+
+_Cumulative accuracy and memory size along the same 92-example stream. The direction of the accuracy change depends on model size._ [Notebook · cell 15](StreamBench_Self_StreamICL_M1.ipynb)
+
+## What to check
+
+The larger model lost two correct answers. A useful control would randomize the retrieved examples while holding prompt length constant. Stream order may also affect the outcome.
+
+Compare the correct-answer counts in the linked CSV before starting any model runs. Use the same stream order for both baselines.
 
 ## What’s inside
 
